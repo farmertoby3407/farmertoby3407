@@ -4,3 +4,4 @@
 - he/him
 - chief gooner at yaoicorp
 - frc 3407
+- yaoi
